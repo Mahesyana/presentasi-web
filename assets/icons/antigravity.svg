@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="agTop" cx="50%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#FBBC05"/>
+      <stop offset="55%" stop-color="#EA4335" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2979FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="agLeft" cx="28%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#34A853" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#2979FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agBase" x1="15%" y1="90%" x2="85%" y2="20%">
+      <stop offset="0%" stop-color="#1A8CFF"/>
+      <stop offset="60%" stop-color="#2979FF"/>
+      <stop offset="100%" stop-color="#4285F4"/>
+    </linearGradient>
+    <clipPath id="agClip">
+      <path d="M50 12C63 12 72 34 79 62C83 78 88 85 84 89C79 92 71 84 64 71C58 60 54 54 50 54C46 54 42 60 36 71C29 84 21 92 16 89C12 85 17 78 21 62C28 34 37 12 50 12Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#agClip)">
+    <rect width="100" height="100" fill="url(#agBase)"/>
+    <rect width="100" height="100" fill="url(#agLeft)"/>
+    <rect width="100" height="100" fill="url(#agTop)"/>
+  </g>
+</svg>
