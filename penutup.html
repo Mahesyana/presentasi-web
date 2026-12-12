@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Penutupan Presentasi Laporan PKL 2026 - CV Karya Pratama Perkasa.">
+  <title>Penutupan - CV Karya Pratama Perkasa</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon-clover.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .penutup-nav-bar {
+      justify-content: flex-end;
+      padding-bottom: 0.75rem;
+    }
+
+    .penutup-nav-bar .brand-sub,
+    .penutup-nav-bar .brand-dot {
+      color: var(--text-muted);
+    }
+
+    .penutup-wrapper .slide-top-row {
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .penutup-wrapper .slide-title-wrap {
+      justify-content: center;
+    }
+
+    .penutup-wrapper .slide-substrip {
+      display: block;
+      margin-left: -2.25rem;
+      margin-right: -2.25rem;
+      padding: 0.52rem 0;
+      border-radius: 0;
+      border-left: none;
+      border-right: none;
+      border-color: var(--border-light);
+      overflow: hidden;
+    }
+
+    .penutup-marquee-track {
+      display: flex;
+      align-items: center;
+      width: max-content;
+      will-change: transform;
+      animation: penutupMarquee 22s linear infinite;
+    }
+
+    .penutup-marquee-group {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      gap: 1.5rem;
+      padding-right: 1.5rem;
+    }
+
+    .penutup-marquee-group .substrip-text {
+      white-space: nowrap;
+      color: var(--text-muted);
+    }
+
+    @keyframes penutupMarquee {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @media (max-width: 1100px) {
+      .penutup-wrapper .slide-substrip {
+        margin-left: -1rem;
+        margin-right: -1rem;
+      }
+    }
+
+    .penutup-hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.25rem 1.5rem;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .penutup-emblem-wrap {
+      position: relative;
+      width: 5.75rem;
+      height: 5.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      background: transparent;
+      border: none;
+      padding: 0;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .penutup-emblem-wrap:hover {
+      transform: scale(1.06);
+    }
+
+    .penutup-emblem-wrap:active {
+      transform: scale(0.95);
+    }
+
+    .penutup-emblem-wrap:focus-visible {
+      outline: 2px solid var(--text-main);
+      outline-offset: 4px;
+    }
+
+    .penutup-emblem-halo {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px dashed var(--border-light);
+      animation: penutupHaloSpin 12s linear infinite;
+    }
+
+    .penutup-emblem {
+      width: 4rem;
+      height: 4rem;
+      color: #E06C34;
+      transform-origin: center center;
+      animation: penutupCloverSpinColor 6s linear infinite;
+    }
+
+    .penutup-clover-color {
+      animation: penutupCloverColorOnly 6s linear infinite;
+    }
+
+    .penutup-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.45rem;
+    }
+
+    .penutup-subtitle {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .penutup-card {
+      max-width: 720px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.85rem;
+      box-shadow: 0 4px 18px rgba(30, 34, 43, 0.04);
+      margin-bottom: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .penutup-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .penutup-closing-note {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-main);
+      padding-top: 0.55rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .penutup-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-penutup-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.65rem;
+      border-radius: 9999px;
+      background-color: var(--text-main);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(30, 34, 43, 0.16);
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-penutup-primary:hover {
+      background-color: #323846;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(30, 34, 43, 0.24);
+      color: #FFFFFF;
+    }
+
+    .btn-penutup-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.65rem;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .btn-penutup-secondary:hover {
+      border-color: var(--text-main);
+      background-color: #FAF7F5;
+      transform: translateY(-2px);
+    }
+
+    /* Hanya clover yang berputar searah jarum jam dan berubah warna tiap 90° */
+    @keyframes penutupCloverSpinColor {
+      0%   { transform: rotate(0deg);     color: #E06C34; }
+      22%  { transform: rotate(79.2deg);  color: #E06C34; }
+      25%  { transform: rotate(90deg);    color: #3A6F8B; }
+      47%  { transform: rotate(169.2deg); color: #3A6F8B; }
+      50%  { transform: rotate(180deg);   color: #C88A16; }
+      72%  { transform: rotate(259.2deg); color: #C88A16; }
+      75%  { transform: rotate(270deg);   color: #8E5A44; }
+      97%  { transform: rotate(349.2deg); color: #8E5A44; }
+      100% { transform: rotate(360deg);   color: #E06C34; }
+    }
+
+    @keyframes penutupCloverColorOnly {
+      0%, 22%, 100% { color: #E06C34; }
+      25%, 47%      { color: #3A6F8B; }
+      50%, 72%      { color: #C88A16; }
+      75%, 97%      { color: #8E5A44; }
+    }
+
+    @keyframes penutupHaloSpin {
+      to { transform: rotate(-360deg); }
+    }
+
+    /* Layar hitam klimaks akhir presentasi */
+    html.finale-active {
+      background-color: #090B0F;
+      overflow: hidden;
+    }
+
+    .finale-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background-color: #090B0F;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.75s ease, visibility 0.75s ease;
+    }
+
+    .finale-overlay.is-active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .finale-clovers {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .fc {
+      position: absolute;
+      width: var(--fc-size, 1.35rem);
+      height: var(--fc-size, 1.35rem);
+      color: var(--fc-color, #E06C34);
+      opacity: 0;
+      transform: scale(0.35) translateY(10px);
+    }
+
+    .finale-overlay.is-active .fc {
+      animation: finaleCloverIn 1.3s cubic-bezier(0.16, 1, 0.3, 1) var(--fc-delay, 2s) forwards,
+                 finaleCloverDrift 5.5s ease-in-out calc(var(--fc-delay, 2s) + 1.3s) infinite alternate;
+    }
+
+    @keyframes finaleCloverIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.35) translateY(12px) rotate(-20deg);
+      }
+      100% {
+        opacity: var(--fc-alpha, 0.38);
+        transform: scale(1) translateY(0) rotate(var(--fc-rot, 0deg));
+      }
+    }
+
+    @keyframes finaleCloverDrift {
+      0% {
+        transform: translateY(0) rotate(var(--fc-rot, 0deg));
+      }
+      100% {
+        transform: translateY(-11px) rotate(calc(var(--fc-rot, 0deg) + 14deg));
+      }
+    }
+
+    @keyframes finaleGradFlow {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    @keyframes finaleBorderGradFlow {
+      0% {
+        background-position: 0 0, 0% 50%;
+      }
+      50% {
+        background-position: 0 0, 100% 50%;
+      }
+      100% {
+        background-position: 0 0, 0% 50%;
+      }
+    }
+
+    .finale-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 600px;
+      gap: 0.85rem;
+    }
+
+    .finale-line {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.32em;
+      min-height: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .finale-line.is-fading {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+
+    .fw {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(10px);
+      background-size: 280% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      transition: opacity 0.48s ease, transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .fw.is-shown {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .finale-line-1 {
+      font-size: clamp(1.45rem, 3.2vw, 1.95rem);
+    }
+
+    .finale-line-1 .fw {
+      background-image: linear-gradient(110deg, #FFFFFF 0%, #F3C45E 25%, #FA8C58 50%, #8BB8D0 75%, #FFFFFF 100%);
+      animation: finaleGradFlow 7s ease-in-out infinite;
+    }
+
+    .finale-line-2 {
+      font-size: clamp(1.1rem, 2.4vw, 1.4rem);
+      font-weight: 700;
+    }
+
+    .finale-line-2 .fw {
+      background-image: linear-gradient(110deg, #F3C45E 0%, #FA8C58 30%, #FFFFFF 60%, #8BB8D0 85%, #F3C45E 100%);
+      animation: finaleGradFlow 7.5s ease-in-out infinite;
+    }
+
+    .finale-line-3 {
+      font-size: clamp(1.02rem, 2.2vw, 1.24rem);
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+    }
+
+    .finale-line-3 .fw {
+      background-image: linear-gradient(110deg, #C7D0DF 0%, #8BB8D0 28%, #F3C45E 56%, #FA8C58 82%, #C7D0DF 100%);
+      animation: finaleGradFlow 8.5s ease-in-out infinite reverse;
+    }
+
+    .finale-reply {
+      font-size: clamp(1.12rem, 2.5vw, 1.42rem);
+      font-weight: 700;
+      margin-top: 0.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .finale-reply .fw {
+      background-image: linear-gradient(110deg, #FFFFFF 0%, #8BB8D0 30%, #F3C45E 62%, #FA8C58 85%, #FFFFFF 100%);
+      animation: finaleGradFlow 7s ease-in-out infinite;
+    }
+
+    .finale-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      opacity: 0;
+      transform: translateY(18px) scale(0.96);
+      pointer-events: none;
+      transition:
+        opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.95s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+
+    .finale-actions.is-shown {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .finale-actions[hidden],
+    .finale-reply[hidden] {
+      display: none;
+    }
+
+    .btn-finale-choice {
+      border: none;
+      cursor: pointer;
+      font-family: var(--font-base);
+    }
+
+    .btn-finale-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.7rem;
+      border-radius: 9999px;
+      background-image: linear-gradient(120deg, #E06C34 0%, #C88A16 28%, #3A6F8B 56%, #8E5A44 82%, #E06C34 100%);
+      background-size: 300% 300%;
+      color: #FFFFFF;
+      font-size: 0.86rem;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 6px 22px rgba(224, 108, 52, 0.25);
+      animation: finaleGradFlow 7s ease-in-out infinite;
+    }
+
+    .btn-finale-back:hover {
+      filter: brightness(1.08);
+      transform: translateY(-2px);
+    }
+
+    .btn-finale-cover {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.74rem 1.45rem;
+      border-radius: 9999px;
+      border: 1.5px solid transparent;
+      background-image:
+        linear-gradient(#090B0F, #090B0F),
+        linear-gradient(120deg, #E06C34 0%, #F3C45E 32%, #8BB8D0 66%, #8E5A44 88%, #E06C34 100%);
+      background-origin: padding-box, border-box;
+      background-clip: padding-box, border-box;
+      background-size: 100% 100%, 300% 300%;
+      animation: finaleBorderGradFlow 7s ease-in-out infinite;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .btn-finale-cover span {
+      background-image: linear-gradient(110deg, #F4F5F7 0%, #F3C45E 35%, #8BB8D0 70%, #F4F5F7 100%);
+      background-size: 260% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: finaleGradFlow 7s ease-in-out infinite;
+    }
+
+    .btn-finale-cover:hover {
+      filter: brightness(1.12);
+      transform: translateY(-2px);
+    }
+
+    .finale-actions > * {
+      opacity: 0;
+      translate: 0 12px;
+      transition:
+        opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+        translate 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.22s ease,
+        filter 0.22s ease;
+    }
+
+    .finale-actions.is-shown > * {
+      opacity: 1;
+      translate: 0 0;
+    }
+
+    .finale-actions.is-shown > *:nth-child(1) {
+      transition-delay: 0.04s, 0.04s, 0s, 0s;
+    }
+
+    .finale-actions.is-shown > *:nth-child(2) {
+      transition-delay: 0.2s, 0.2s, 0s, 0s;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .penutup-emblem-halo,
+      .penutup-emblem,
+      .penutup-clover-color,
+      .penutup-marquee-track,
+      .finale-overlay.is-active .fc,
+      .finale-line-1 .fw,
+      .finale-line-2 .fw,
+      .finale-line-3 .fw,
+      .finale-reply .fw,
+      .btn-finale-back,
+      .btn-finale-cover,
+      .btn-finale-cover span {
+        animation: none !important;
+      }
+      .finale-overlay.is-active .fc {
+        opacity: var(--fc-alpha, 0.35);
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="slide-body">
+
+  <svg class="svg-symbols" aria-hidden="true">
+    <symbol id="clover-icon" viewBox="0 0 100 100">
+      <g transform="translate(50, 50)">
+        <path d="M 0,0 C -16,-8 -22,-24 -10,-34 C -4,-37 0,-32 0,-30 C 0,-32 4,-37 10,-34 C 22,-24 16,-8 0,0 Z"/>
+        <path d="M 0,0 C -16,-8 -22,-24 -10,-34 C -4,-37 0,-32 0,-30 C 0,-32 4,-37 10,-34 C 22,-24 16,-8 0,0 Z" transform="rotate(120)"/>
+        <path d="M 0,0 C -16,-8 -22,-24 -10,-34 C -4,-37 0,-32 0,-30 C 0,-32 4,-37 10,-34 C 22,-24 16,-8 0,0 Z" transform="rotate(240)"/>
+        <circle cx="0" cy="0" r="3"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="slide-container">
+
+    <svg class="clover-watermark clover-top-right penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+    <svg class="clover-watermark clover-bottom-left penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+    <svg class="clover-ornament clover-ornament-gold-left penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+    <svg class="clover-ornament clover-ornament-blue-right penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+
+    <header class="slide-nav-bar penutup-nav-bar">
+      <div class="deck-brand">
+        <span class="brand-text">CV Karya Pratama Perkasa</span>
+        <span class="brand-dot">&bull;</span>
+        <span class="brand-sub">Ujian PKL 2026</span>
+      </div>
+    </header>
+
+    <main class="slide-card-wrapper penutup-wrapper">
+
+      <div class="slide-top-row">
+        <div class="slide-title-wrap">
+          <h1 class="slide-main-title">Penutup Presentasi</h1>
+        </div>
+      </div>
+
+      <div class="slide-substrip">
+        <div class="penutup-marquee-track">
+          <div class="penutup-marquee-group">
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">Akhir Pemaparan Praktik Kerja Lapangan</span>
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">Terima Kasih Atas Perhatian &amp; Bimbingannya</span>
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">Mohon Maaf Atas Segala Kekurangan</span>
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">CV Karya Pratama Perkasa &bull; Ujian PKL 2026</span>
+          </div>
+          <div class="penutup-marquee-group" aria-hidden="true">
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">Akhir Pemaparan Praktik Kerja Lapangan</span>
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">Terima Kasih Atas Perhatian &amp; Bimbingannya</span>
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">Mohon Maaf Atas Segala Kekurangan</span>
+            <svg class="substrip-icon penutup-clover-color" fill="currentColor"><use href="#clover-icon"/></svg>
+            <span class="substrip-text">CV Karya Pratama Perkasa &bull; Ujian PKL 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="penutup-hero">
+        <button type="button" id="btnCloverClose" class="penutup-emblem-wrap" title="Akhiri presentasi" aria-label="Akhiri presentasi">
+          <span class="penutup-emblem-halo" aria-hidden="true"></span>
+          <svg class="penutup-emblem" fill="currentColor" aria-hidden="true"><use href="#clover-icon"/></svg>
+        </button>
+
+        <h2 class="penutup-title">Terima Kasih</h2>
+        <p class="penutup-subtitle">Pemaparan Presentasi PKL Telah Selesai Dilaksanakan</p>
+
+        <div class="penutup-card">
+          <p class="penutup-desc">
+            Terima kasih yang sebesar-besarnya saya ucapkan kepada dewan guru penguji, guru pembimbing SMK TI Bali Global Denpasar, serta pembimbing industri dan seluruh keluarga besar CV Karya Pratama Perkasa atas segala ilmu, bimbingan, dan kesempatan selama pelaksanaan Praktik Kerja Lapangan.
+          </p>
+          <p class="penutup-desc">
+            Saya juga memohon maaf yang setulus-tulusnya apabila selama penyampaian materi maupun dalam penyusunan laporan masih terdapat tutur kata yang kurang berkenan atau kekurangan teknis. Semoga pengalaman dan hasil karya ini dapat membawa manfaat bagi kita semua.
+          </p>
+          <p class="penutup-closing-note">
+            Demikian akhir presentasi saya — atas perhatian Bapak/Ibu sekalian, saya ucapkan terima kasih.
+          </p>
+        </div>
+
+        <div class="penutup-actions">
+          <a href="menu.html" class="btn-penutup-primary">
+            <span>&larr;</span>
+            <span>Kembali ke Meja Menu</span>
+          </a>
+          <a href="index.html" class="btn-penutup-secondary">
+            <span>Kembali ke Cover Depan</span>
+          </a>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <div class="finale-overlay" id="finaleOverlay" aria-hidden="true">
+    <div class="finale-clovers" id="finaleClovers" aria-hidden="true"></div>
+
+    <div class="finale-content">
+      <p class="finale-line finale-line-1" id="finaleText" aria-live="polite"></p>
+
+      <div class="finale-actions" id="finaleChoiceActions">
+        <button type="button" class="btn-finale-back btn-finale-choice" id="btnFinaleOk">
+          <span>Tidak ada</span>
+        </button>
+        <button type="button" class="btn-finale-cover btn-finale-choice" id="btnFinaleStay">
+          <span>Aku masih ingin melihat</span>
+        </button>
+      </div>
+
+      <div class="finale-actions" id="finaleNavActions" hidden>
+        <a href="menu.html" class="btn-finale-back" data-direction="back">
+          <span>&larr;</span>
+          <span>Kembali ke Meja Menu</span>
+        </a>
+        <a href="index.html" class="btn-finale-cover" data-direction="back">
+          <span>Ke Cover Depan</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      const cloverBtn = document.getElementById('btnCloverClose');
+      const overlay = document.getElementById('finaleOverlay');
+      const cloversHost = document.getElementById('finaleClovers');
+      const textEl = document.getElementById('finaleText');
+      const choiceActions = document.getElementById('finaleChoiceActions');
+      const btnOk = document.getElementById('btnFinaleOk');
+      const btnStay = document.getElementById('btnFinaleStay');
+      const navActions = document.getElementById('finaleNavActions');
+      if (!cloverBtn || !overlay || !textEl) return;
+
+      if (cloversHost) {
+        const spots = [
+          [7, 14, 1.35, '#E06C34', 0.42, 1.5, -14],
+          [88, 16, 1.6, '#8BB8D0', 0.4, 1.8, 18],
+          [16, 80, 1.3, '#F3C45E', 0.42, 2.1, 10],
+          [80, 78, 1.55, '#8E5A44', 0.45, 2.4, -12],
+          [28, 10, 1.05, '#8BB8D0', 0.34, 2.7, 22],
+          [68, 11, 1.25, '#F3C45E', 0.38, 3.0, -8],
+          [5, 44, 1.2, '#F3C45E', 0.36, 3.25, 16],
+          [92, 48, 1.4, '#E06C34', 0.4, 3.5, -20],
+          [38, 86, 1.15, '#E06C34', 0.35, 3.75, 8],
+          [62, 87, 1.3, '#8BB8D0', 0.38, 4.0, -16],
+          [18, 32, 1.0, '#8E5A44', 0.32, 4.25, 24],
+          [82, 34, 1.1, '#F3C45E', 0.34, 4.5, -10],
+          [12, 62, 1.45, '#8BB8D0', 0.36, 4.75, -18],
+          [86, 65, 1.25, '#F3C45E', 0.36, 5.0, 14],
+          [48, 8, 0.95, '#E06C34', 0.3, 5.25, -6],
+          [50, 91, 1.05, '#8E5A44', 0.34, 5.5, 12],
+          [24, 22, 0.9, '#F3C45E', 0.28, 5.75, 20],
+          [75, 24, 0.95, '#E06C34', 0.3, 6.0, -14],
+          [6, 26, 1.1, '#8E5A44', 0.32, 6.25, 15],
+          [94, 30, 1.0, '#8BB8D0', 0.32, 6.5, -22],
+          [9, 73, 1.05, '#E06C34', 0.32, 6.75, 9],
+          [90, 82, 1.2, '#8BB8D0', 0.34, 7.0, -11],
+          [30, 72, 0.95, '#8BB8D0', 0.28, 7.25, 19],
+          [70, 68, 1.0, '#E06C34', 0.3, 7.5, -17],
+          [14, 48, 0.9, '#8E5A44', 0.28, 7.75, -9],
+          [84, 51, 0.95, '#F3C45E', 0.3, 8.0, 21],
+          [41, 18, 0.85, '#F3C45E', 0.26, 8.25, 13],
+          [59, 17, 0.9, '#8E5A44', 0.28, 8.5, -15]
+        ];
+
+        cloversHost.innerHTML = spots
+          .map((s) =>
+            '<svg class="fc" fill="currentColor" style="left:' + s[0] + '%;top:' + s[1] + '%;--fc-size:' + s[2] + 'rem;--fc-color:' + s[3] + ';--fc-alpha:' + s[4] + ';--fc-delay:' + s[5] + 's;--fc-rot:' + s[6] + 'deg;"><use href="#clover-icon"/></svg>'
+          )
+          .join('');
+      }
+
+      const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+      function prepareWords(el, text) {
+        const words = text.trim().split(/\s+/);
+        el.innerHTML = words
+          .map((w, idx) => '<span class="fw" style="animation-delay:' + (idx * -0.4) + 's">' + w + '</span>')
+          .join('');
+        return Array.from(el.querySelectorAll('.fw'));
+      }
+
+      function revealWords(spans, stepMs) {
+        spans.forEach((span, idx) => {
+          setTimeout(() => {
+            span.classList.add('is-shown');
+          }, 40 + idx * stepMs);
+        });
+        return 40 + spans.length * stepMs;
+      }
+
+      async function showSentence(text, styleClass, stepMs, holdMs) {
+        textEl.className = 'finale-line ' + styleClass;
+        const spans = prepareWords(textEl, text);
+        await new Promise((r) => requestAnimationFrame(r));
+        const endOffset = revealWords(spans, stepMs);
+        await wait(endOffset);
+        if (holdMs != null) {
+          await wait(holdMs);
+          textEl.classList.add('is-fading');
+          await wait(460);
+        }
+      }
+
+      let triggered = false;
+      let answered = false;
+
+      cloverBtn.addEventListener('click', async () => {
+        if (triggered) return;
+        triggered = true;
+
+        document.documentElement.classList.add('finale-active');
+        overlay.classList.add('is-active');
+        overlay.setAttribute('aria-hidden', 'false');
+
+        await wait(2000);
+        await showSentence('Kenapa masih di sini?', 'finale-line-1', 260, 1050);
+        await showSentence('Presentasi sudah berakhir.', 'finale-line-2', 280, 1050);
+        await showSentence('Masih ada yang mau dilihat?', 'finale-line-3', 240, null);
+
+        await wait(250);
+        if (choiceActions) {
+          void choiceActions.offsetWidth;
+          requestAnimationFrame(() => choiceActions.classList.add('is-shown'));
+        }
+      });
+
+      async function showReply(text, showNav) {
+        if (answered) return;
+        answered = true;
+
+        if (choiceActions) choiceActions.classList.remove('is-shown');
+        textEl.classList.add('is-fading');
+
+        await wait(480);
+        if (choiceActions) choiceActions.hidden = true;
+        if (showNav && navActions) {
+          navActions.hidden = false;
+          void navActions.offsetWidth;
+        }
+
+        await showSentence(text, 'finale-reply', 240, null);
+
+        if (showNav && navActions) {
+          await wait(260);
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => navActions.classList.add('is-shown'));
+          });
+        }
+      }
+
+      if (btnOk) {
+        btnOk.addEventListener('click', () => {
+          showReply('Kamu bisa menutup website ini.', false);
+        });
+      }
+
+      if (btnStay) {
+        btnStay.addEventListener('click', () => {
+          showReply('Silakan.', true);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
