@@ -478,6 +478,16 @@
   object-position: center 20%;
 }
 
+.ch-media-figure.is-compact {
+  max-width: 420px;
+  margin: auto;
+  align-self: center;
+}
+
+.ch-media-figure.is-compact .ch-media-img {
+  object-position: center center;
+}
+
 /* Marquee tampilan project bergeser ke kiri secara halus dan berulang */
 .ch-marquee-wrap {
   margin-top: 0.95rem;
@@ -823,16 +833,25 @@
     font-size: 1.15rem;
   }
 
-  .ch-marquee-item {
-    flex: 0 0 285px;
+  .ch-marquee-viewport {
+    padding: 0.7rem 0;
   }
 
-  .ch-grid.is-cols-3 {
+  .ch-marquee-item {
+    flex: 0 0 265px;
+  }
+
+  .ch-grid.is-cols-3,
+  .ch-ps-grid {
     grid-template-columns: 1fr;
   }
 
+  .ch-stats {
+    gap: 0.85rem 1.25rem;
+  }
+
   .ch-tool-slot {
-    flex: 1 1 160px;
+    flex: 1 1 140px;
   }
 }
 
@@ -1072,25 +1091,26 @@ body.ch-lightbox-open .ch-slider-track {
 
 @media (max-width: 720px) {
   .ch-lightbox {
-    padding: 0.85rem;
+    padding: 0.75rem;
+  }
+
+  .ch-lightbox-media-wrap {
+    gap: 0.45rem;
   }
 
   .ch-lightbox-media {
-    max-width: 94vw;
+    max-width: calc(96vw - 5.3rem);
+    max-height: 70vh;
   }
 
   .ch-lightbox-nav {
-    position: fixed;
-    bottom: 5.5rem;
-    z-index: 5;
+    width: 2.2rem;
+    height: 2.2rem;
+    font-size: 1.15rem;
   }
 
-  .ch-lightbox-nav.is-prev {
-    left: 1rem;
-  }
-
-  .ch-lightbox-nav.is-next {
-    right: 1rem;
+  .ch-lightbox-footer {
+    padding: 0.55rem 0.8rem;
   }
 
   .ch-lightbox-hint {

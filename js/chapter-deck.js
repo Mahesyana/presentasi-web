@@ -150,7 +150,12 @@
                 ['Kompetensi', 'Rekayasa Perangkat Lunak (RPL)']
               ]) +
             '</div>' +
-            IMG('Slot Gambar: Lingkungan Kerja RPL', 'Foto atau ilustrasi aktivitas software development / coding di dunia kerja', 'is-tall') +
+            PHOTO(
+              'assets/images/smk_ti_bali_global.jpg',
+              'Gedung SMK TI Bali Global Denpasar',
+              'SMK TI Bali Global Denpasar — Sekolah pelaksana program PKL keahlian RPL',
+              'is-compact'
+            ) +
           '</div>'
       },
       {

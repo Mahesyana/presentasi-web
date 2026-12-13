@@ -545,20 +545,128 @@ body.page-exiting-back {
 
 @media (max-width: 1024px) {
   .cover-hero {
-    padding: 2.5rem 2rem 1.5rem 2rem;
+    padding: 2rem 1.75rem 1.5rem 1.75rem;
   }
 
   .cover-container {
     grid-template-columns: 1fr;
-    gap: 3rem;
+    gap: 2rem;
+  }
+
+  .cover-photo-wrapper {
+    order: -1;
+  }
+
+  .cover-content {
+    align-items: center;
+  }
+
+  .cover-kicker {
+    justify-content: center;
+  }
+
+  .cover-titles {
+    align-items: center;
+    text-align: center;
+  }
+
+  .company-subgroup {
+    justify-content: center;
+  }
+
+  .student-card {
+    width: 100%;
+  }
+
+  .cover-actions {
+    justify-content: center;
+    width: 100%;
   }
 
   .main-title {
-    font-size: 2.5rem;
+    font-size: 2.4rem;
   }
 
   .photo-card {
-    max-width: 280px;
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 640px) {
+  .cover-hero {
+    padding: 1.35rem 1.15rem 1.25rem 1.15rem;
+  }
+
+  .clover-top-right {
+    width: 17rem;
+    height: 17rem;
+  }
+
+  .clover-bottom-left {
+    width: 14rem;
+    height: 14rem;
+  }
+
+  .cover-container {
+    gap: 1.35rem;
+  }
+
+  .cover-content {
+    gap: 1.15rem;
+  }
+
+  .photo-card {
+    max-width: 210px;
+    padding: 0.65rem;
+    border-radius: var(--radius-lg);
+  }
+
+  .main-title {
+    font-size: clamp(1.7rem, 7vw, 2.15rem);
+  }
+
+  .company-name {
+    font-size: clamp(1.12rem, 4.8vw, 1.38rem);
+  }
+
+  .student-card {
+    padding: 1.1rem 1.15rem;
+  }
+
+  .student-card-header {
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.65rem;
+  }
+
+  .student-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .item-value {
+    font-size: 0.96rem;
+  }
+
+  .cover-actions {
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-top: 0.25rem;
+  }
+
+  .cover-actions .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.94rem;
+  }
+
+  .cover-footer {
+    margin-top: 1.4rem;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.76rem;
   }
 }
 
@@ -804,6 +912,16 @@ html.show-intro-loader body.deck-body {
 
 .motto-clover-quote.is-close {
   color: var(--ornament-blue-dark);
+}
+
+@media (max-width: 720px) {
+  .loader-motto {
+    white-space: normal;
+    flex-wrap: wrap;
+    font-size: clamp(0.95rem, 3.8vw, 1.12rem);
+    line-height: 1.45;
+    gap: 0.35rem;
+  }
 }
 
 .loader-bar-wrap {
@@ -1453,12 +1571,50 @@ html.show-intro-loader body.deck-body {
 }
 
 @media (max-width: 640px) {
+  .deck-container {
+    padding: 1.15rem 1rem;
+    gap: 1.15rem;
+  }
+
+  .deck-nav-bar {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding-bottom: 0.8rem;
+  }
+
+  .deck-brand {
+    flex-wrap: wrap;
+    gap: 0.3rem 0.5rem;
+    font-size: 0.74rem;
+  }
+
+  .menu-title {
+    font-size: 1.42rem;
+  }
+
   .menu-cards-grid {
     grid-template-columns: 1fr;
+    gap: 1.1rem;
   }
 
   .menu-card {
-    max-width: 320px;
+    max-width: 310px;
+    height: auto;
+    aspect-ratio: auto;
+    min-height: 280px;
+  }
+
+  .btn-menu-penutup {
+    width: 100%;
+    max-width: 310px;
+    justify-content: center;
+  }
+
+  .deck-footer,
+  .slide-footer {
+    justify-content: center;
+    text-align: center;
+    font-size: 0.74rem;
   }
 }
 
@@ -2463,10 +2619,25 @@ html.show-intro-loader body.deck-body {
     grid-template-columns: 1fr;
   }
 
+  .slide-main-title {
+    font-size: 1.42rem;
+  }
+
   .chapter-nav-row {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.7rem;
+  }
+
+  .chapter-nav-row .chapter-progress-clovers {
+    order: -1;
+  }
+
+  .chapter-nav-row .btn-slide-prev,
+  .chapter-nav-row .btn-slide-next {
+    width: 100%;
+    justify-content: center;
+    min-width: 0;
   }
 
   .tech-components-grid {
