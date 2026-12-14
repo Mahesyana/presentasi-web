@@ -380,24 +380,6 @@ body.page-exiting-back {
   transform: translateX(5px);
 }
 
-.btn-secondary {
-  background-color: #FFFFFF;
-  color: var(--ornament-blue-dark);
-  border-color: var(--border-blue);
-}
-
-.btn-secondary:hover {
-  background-color: var(--ornament-blue-light);
-  transform: translateY(-2px);
-}
-
-.btn-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--ornament-blue);
-}
-
 .cover-photo-wrapper {
   display: flex;
   justify-content: center;
